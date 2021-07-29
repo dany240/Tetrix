@@ -1,0 +1,204 @@
+<!DOCTYPE html lang="es">
+<html>
+<link rel="stylesheet" href="./css/materialize.css">
+<script type="module" src="./javascript/tetrix.js"></script>
+<script type="module" src="./javascript/index.js"></script>
+
+<head>
+    <title> Triki</title>
+</head>
+
+<style>
+    footer {
+        background-color: blue;
+    }
+    
+    input[type="button"] {
+        width: 100%;
+        height: 55px;
+    }
+    
+    tr {
+        border: 10px;
+    }
+    
+    .medio {
+        width: 50%;
+        float: left;
+    }
+    
+    table {
+        width: 100%;
+    }
+    
+    #tablero-juego {
+        border: blue 10x groove;
+    }
+    
+    table td {
+        width: 10%;
+    }
+    
+    #body {
+        width: 100%;
+        height: 90%;
+    }
+    
+    body {
+        display: block;
+    }
+</style>
+
+
+<body>
+    <nav class="nav-fixed">
+
+        <div id="org-nav" class="nav-wrapper container ">
+            <ul class="center ">
+                <li>
+                    <a>Jugador 1</a>
+                </li>
+                <li>
+                    <a><input type="text" id="jugador1" value="X"></a>
+                </li>
+                <li>
+                    <a>Jugador 2</a>
+                </li>
+                <li>
+                    <a><input type="text" id="jugador2" value="Y"></a>
+                </li>
+                <li>
+                    <a><button id="iniciar">Iniciar</button></a>
+                </li>
+            </ul>
+        </div>
+
+    </nav>
+
+    <div class=" container" id="body">
+        <div class="medio">
+            <table id="info">
+                <tr class="row center">
+                    <th>Jugador</th>
+                    <th>Turno</th>
+                    <th>cordenadas</th>
+                </tr>
+                <tr class="row center">
+                    <td>
+                        <p id="J1-n">J1</p>
+                    </td>
+                    <td>
+                        <p id="J1">0</p>
+                    </td>
+                    <td>
+                        <p id="J1-data"></p>
+                    </td>
+
+                </tr>
+                <tr class="row center">
+                    <td>
+                        <p id="J2-n">J2</p>
+                    </td>
+                    <td>
+                        <p id="J2">0</p>
+                    </td>
+                    <td>
+                        <p id="J2-data"></p>
+                    </td>
+
+                </tr>
+
+                <tr class="row center">
+                    <td rowspan="2">
+                        <a>Digite Cordenadas</a>
+                    </td>
+                    <td class="cols4">
+                        <label for="x">X</label>
+
+                        <input type="number" id="x" min="0" max="2">
+                    </td>
+                </tr>
+                <tr class="row center">
+                    <td class="cols4">
+                        <label for="y">Y</label>
+                        <input type="number" id="y" min="0" max="2">
+                    </td>
+                </tr>
+                <tr class="row center">
+                    <td>
+                        <button id="aceptar">Aceptar</button>
+                    </td>
+                </tr>
+
+
+            </table>
+        </div>
+
+        <div class=" medio" id="">
+            <div id="tablero-juego" class="container center">
+
+                <div class="container center">
+                    <h1>Tablero</h1>
+
+                </div>
+                <table>
+
+                    <tr class="row center">
+                        <td class="col s4 center">
+                            <input type="button" celda="00" id="00" value=" ">
+                        </td>
+                        <td class="col s4  center">
+                            <input type="button" celda="01" id="01" value=" ">
+                        </td>
+                        <td class="col s4 center">
+                            <input type="button" celda="02" id="02" value=" ">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                    </tr>
+                    <tr class="row center">
+                        <td class="col s4 center">
+                            <input type="button" celda="10" id="10" value=" ">
+                        </td>
+                        <td class="col s4  center">
+                            <input type="button" celda="11" id="11" value=" ">
+                        </td>
+                        <td class="col s4 center">
+                            <input type="button" celda="12" id="12" value=" ">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                    </tr>
+                    <tr class="row center">
+                        <td class="col s4 center">
+                            <input type="button" celda="20" id="20" value=" ">
+                        </td>
+                        <td class="col s4  center">
+                            <input type="button" celda="21" id="21" value=" ">
+                        </td>
+                        <td class="col s4 center">
+                            <input type="button" celda="22" id="22" value=" ">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+    <footer class="page-footer">
+        <div class="container">
+            <div class="row center">
+                <div class="col l6 s12">
+                    <h5 id="res" class="white-text">resultado</h5>
+                </div>
+            </div>
+        </div>
+
+</body>
+
+
+</html>

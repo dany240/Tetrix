@@ -1,0 +1,17 @@
+{
+    "name": "WebContent",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "tsc": "babel --presets @babel/preset-typescript ./javascript/*.ts"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@babel/preset-typescript": "^7.10.4",
+        "typescript": "^4.0.2"
+    }
+}
